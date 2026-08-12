@@ -1,0 +1,6 @@
+{
+  "name": "Higher Secondary School HRMS & SMS Portfolio",
+  "description": "An interactive Sales Manager presentation deck and portfolio featuring HRMS, SMS, and Unified System Integration with a Blue & Orange theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
